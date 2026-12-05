@@ -10,7 +10,7 @@ export async function getStaticPaths() {
   const articles = (await articlesPublies()).filter((a) => a.data.type === 'article');
   return articles.map((article) => ({ params: { id: article.id }, props: { article } }));
 }
-const { article } = Astro.props;
+const { article, brouillon = false } = Astro.props;
 const d = article.data;
 const r = rubrique(d.rubrique);
 const visuel = image(d.image);
@@ -21,7 +21,14 @@ const lienEdition = `https://app.pagescms.org/thierry278/thierrybrenet.fr/main/c
 const serie = d.serie ? series[d.serie] : undefined;
 const eps = d.serie ? await episodes(d.serie) : [];
 ---
-<Base title={d.title} description={d.dek} image={apercu} date={d.date}>
+<Base title={d.title} description={d.dek} image={apercu} date={d.date} noindex={brouillon}>
+  {brouillon && (
+    <div style="position:sticky;top:0;z-index:60;background:#a3361d;color:#fff;padding:.7rem 1rem;text-align:center;font:600 .9rem Inter,sans-serif">
+      BROUILLON — non publié, invisible sur le site.
+      Pour le publier : ouvrir l'éditeur et décocher « Brouillon ».
+      <a href={lienEdition} style="margin-left:.8rem;background:#fff;color:#a3361d;padding:.3rem .8rem;border-radius:4px;text-decoration:none">✎ Ouvrir l'éditeur</a>
+    </div>
+  )}
   <article class="article">
     <a class="eyebrow" href={lienRubrique(d.rubrique)} style="text-decoration:none">{r?.label}</a>
     <h1>{d.title}</h1>

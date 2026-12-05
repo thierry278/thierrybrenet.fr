@@ -1,0 +1,14 @@
+---
+// Aperçu privé des brouillons : mêmes mise en page et même rendu que l'article publié,
+// avec un bandeau « BROUILLON », sans référencement (noindex, absent du plan du site, des listes et de l'accueil).
+// Quand « Brouillon » est décoché dans l'éditeur, l'article passe à /article/<titre>/ et cette page disparaît.
+import { getCollection } from 'astro:content';
+import Article from '../article/[id].astro';
+
+export async function getStaticPaths() {
+  const brouillons = await getCollection('articles', ({ data }) => data.brouillon && data.type === 'article');
+  return brouillons.map((article) => ({ params: { id: article.id }, props: { article } }));
+}
+const { article } = Astro.props;
+---
+<Article article={article} brouillon={true} />

@@ -15,5 +15,5 @@ export default defineConfig({
     '/portraits/': '/rubriques/rencontres/',
     '/cyber/': '/rubriques/cyber/',
   },
-  integrations: [sitemap()],
+  integrations: [sitemap({ filter: (page) => !page.includes('/brouillon/') })],
 });

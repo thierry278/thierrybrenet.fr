@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /brouillon/
 
 Sitemap: https://thierrybrenet.fr/sitemap-index.xml
