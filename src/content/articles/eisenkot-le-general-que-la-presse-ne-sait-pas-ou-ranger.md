@@ -7,7 +7,7 @@ type: article
 format: Article
 date: 2026-12-05
 minutes: 3
-une: false
+une: true
 brouillon: false
 image: "2026/12/eisenkot-1200x627.jpg"
 hashtags: ["Comprendre", "Monde"]
