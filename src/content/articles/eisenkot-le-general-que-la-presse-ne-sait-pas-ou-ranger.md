@@ -23,7 +23,7 @@ Commençons par la plus personnelle des étiquettes. Les médias le disent plus 
 
 ## Un « relatif novice », mais pas que…
 
-Discret, soit. Novice, c'est moins sûr. « Relatif » serait plus juste : dès 1999, il est secrétaire militaire du Premier ministre Ehud Barak. Il entre en politique en 2022 avec Benny Gantz, siège au cabinet de guerre après le 7 octobre 2023, le quitte en juin 2024 et critique depuis la stratégie du gouvernement. Seules les urnes sont nouvelles pour lui.
+Discret, soit. Novice, c'est moins sûr. « Relatif », et c'est le mot juste : dès 1999, il est secrétaire militaire du Premier ministre Ehud Barak. Il entre en politique en 2022 avec Benny Gantz, siège au cabinet de guerre après le 7 octobre 2023, le quitte en juin 2024 et critique depuis la stratégie du gouvernement. Seules les urnes sont nouvelles pour lui.
 
 ## « Faucon », mais pas que…
 
