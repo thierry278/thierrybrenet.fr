@@ -17,7 +17,8 @@ const visuel = image(d.image);
 const apercu = image(d.vignette) ?? visuel; // aperçu LinkedIn : vignette 1,91:1 quand elle existe
 const { Content } = await render(article);
 const fichier = article.filePath ?? `src/content/articles/${article.id}.md`;
-const lienEdition = `https://app.pagescms.org/thierry278/thierrybrenet.fr/main/collection/articles/edit/${article.id}.md`;
+// Format réel des adresses Pages CMS : /github/<compte>/<dépôt>/<branche>/collection/<collection>/entry/<chemin complet du fichier>
+const lienEdition = `https://app.pagescms.org/github/thierry278/thierrybrenet.fr/main/collection/articles/entry/${fichier}`;
 const serie = d.serie ? series[d.serie] : undefined;
 const eps = d.serie ? await episodes(d.serie) : [];
 ---
