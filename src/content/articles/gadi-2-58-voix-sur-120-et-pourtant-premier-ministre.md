@@ -5,10 +5,10 @@ accroche: "58 oui, 50 non, 12 abstentions : Eisenkot gouverne sans les 61."
 rubrique: geopolitique
 type: article
 format: Article
-date: 2026-12-17
+date: 2026-12-14
 minutes: 3
 une: false
-brouillon: true
+brouillon: false
 image: "2026/12/gadi2-1200x627.jpg"
 hashtags: ["Comprendre", "Monde"]
 ---
